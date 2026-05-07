@@ -27,7 +27,7 @@ https://authentication-system-localsorage.netlify.app/
 
 ## Technologies Used
 
-- React.js
+- html
 - JavaScript (ES6+)
 - CSS / Tailwind CSS
 - LocalStorage API
@@ -68,20 +68,6 @@ In production applications:
 - Passwords should never be stored in LocalStorage
 - Authentication should be handled using secure backend services
 - Tokens should be securely managed using HttpOnly cookies or secure authentication strategies
-
----
-
-## Project Structure
-
-```bash
-src/
-├── components/
-├── pages/
-├── hooks/
-├── utils/
-├── styles/
-└── App.js
-```
 
 ---
 
