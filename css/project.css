@@ -1,0 +1,94 @@
+*{
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "Cairo", sans-serif;
+}
+a {
+    text-decoration: none;
+}
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px 57px;
+}
+.page{
+    background-color: #eee;
+    min-height: 700px;
+}
+#day,#month,#year{
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    margin-bottom: 15px;
+    outline: none;
+    border-color:rgb(107, 71, 143) ;
+}
+label{
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 0.5;
+    margin-bottom: 5px;
+}
+.project::after{
+    content: "";
+    width: 75%;
+    height: 2px;
+
+    background-color: rgb(107, 71, 143);
+    
+}
+span input{
+    z-index: 999999;
+    background-color:rgb(107, 71, 143) ;
+    width: 70px;
+    height: 40px;
+    border-radius: 6px;
+    margin-left: calc(100% - 100px );
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+div span{
+    color: rgb(107, 71, 143);
+}
+.d{
+    margin-top: 15px;
+}
+@media (max-width: 767px) {
+    #day,#month,#year{
+        width: 40px !important;
+    }
+    .d{
+        width: fit-content !important;
+        padding: 0 !important;
+        margin-left: calc(100% - 35px);
+        height: fit-content;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
